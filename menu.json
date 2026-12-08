@@ -1,0 +1,84 @@
+[
+    {
+        "item_id": "M101",
+        "name": "Masala Dosa",
+        "category": "South Indian",
+        "base_price": 60.0,
+        "stock": 120,
+        "is_combo": false
+    },
+    {
+        "item_id": "M102",
+        "name": "Idli Sambar (2 pcs)",
+        "category": "South Indian",
+        "base_price": 40.0,
+        "stock": 150,
+        "is_combo": false
+    },
+    {
+        "item_id": "M103",
+        "name": "Veg Sandwich",
+        "category": "Snacks",
+        "base_price": 45.0,
+        "stock": 97,
+        "is_combo": false
+    },
+    {
+        "item_id": "M104",
+        "name": "Samosa (2 pcs)",
+        "category": "Snacks",
+        "base_price": 30.0,
+        "stock": 200,
+        "is_combo": false
+    },
+    {
+        "item_id": "M105",
+        "name": "Cold Coffee",
+        "category": "Beverages",
+        "base_price": 55.0,
+        "stock": 110,
+        "is_combo": false
+    },
+    {
+        "item_id": "M106",
+        "name": "Masala Chai",
+        "category": "Beverages",
+        "base_price": 20.0,
+        "stock": 250,
+        "is_combo": false
+    },
+    {
+        "item_id": "M107",
+        "name": "Chole Bhature",
+        "category": "North Indian",
+        "base_price": 75.0,
+        "stock": 90,
+        "is_combo": false
+    },
+    {
+        "item_id": "M108",
+        "name": "Paneer Roll",
+        "category": "North Indian",
+        "base_price": 65.0,
+        "stock": 100,
+        "is_combo": false
+    },
+    {
+        "item_id": "C201",
+        "name": "Dosa + Chai Combo",
+        "category": "Combos",
+        "base_price": 80.0,
+        "stock": 80,
+        "is_combo": true,
+        "discount_pct": 10.0
+    },
+    {
+        "item_id": "C202",
+        "name": "Samosa + Coffee Combo",
+        "category": "Combos",
+        "base_price": 85.0,
+        "stock": 80,
+        "is_combo": true,
+        "discount_pct": 12.0
+    }
+]

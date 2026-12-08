@@ -1,0 +1,10 @@
+CANTEEN BILLING & SALES ANALYTICS SUMMARY
+==========================================
+Records Processed       : 67 clean rows (removed 1 duplicates)
+Active Food Categories  : Beverages, Combos, North Indian, Snacks, South Indian
+Total Revenue (Recursive): Rs. 7775.40
+Mean Order Value (NumPy): Rs. 116.05 | Median: Rs. 110.00 | Std Dev: Rs. 66.09
+Best-Selling Item       : Masala Chai (27 units sold)
+Peak Operating Hour     : 13:00 hrs
+High-Value Orders (>150): 16 orders
+Charts Saved            : chart1_daily_revenue.png, chart2_category_pie.png, chart3_peak_hours.png
