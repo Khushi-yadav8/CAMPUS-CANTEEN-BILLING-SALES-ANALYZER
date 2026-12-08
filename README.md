@@ -127,7 +127,3 @@ order
 -   **pandas** --- reading and processing sales data
 -   **CSV** --- storing order records
 -   **JSON** --- menu data storage (through the storage module)
-
-## Author
-
-Add your name and course details here.
